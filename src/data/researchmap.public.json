@@ -116,14 +116,6 @@
       },
       "start": "2019-04",
       "end": "2024-03"
-    },
-    {
-      "organization": {
-        "ja": "慶應義塾高等学校",
-        "en": "Keio Senior High School"
-      },
-      "start": "2016-04",
-      "end": "2019-03"
     }
   ],
   "publications": [
@@ -161,6 +153,24 @@
     }
   ],
   "presentations": [
+    {
+      "title": {
+        "ja": "齧⻭類の状態依存的な⾳選好⾏動"
+      },
+      "authors": {
+        "ja": [
+          "木村 亮太",
+          "星野 有佐",
+          "白松(磯口) 知世",
+          "高橋 宏知"
+        ]
+      },
+      "event": {
+        "ja": "ASCONE (Autumn School for Computational Neuroscience)"
+      },
+      "date": "2026-12",
+      "type": "poster"
+    },
     {
       "title": {
         "ja": "齧歯類の音選好行動における瞳孔径計測"
